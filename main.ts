@@ -2,6 +2,7 @@
 // Node.js standard library only; no network access.
 // Validates the bundled entry.png and copies it byte-for-byte to the
 // output directory ($MAKEFUN_OUTPUT_DIR, default /output).
+// The image itself is rendered by render_news.py (Pillow primitives).
 
 import { copyFileSync, mkdirSync, readFileSync, statSync } from "node:fs";
 import { dirname, join } from "node:path";
